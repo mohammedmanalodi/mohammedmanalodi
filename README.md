@@ -11,19 +11,7 @@ Applied AI Engineer · Kerala, India<br>
 
 <br>
 
-I like the part of AI that happens after the demo: getting a model to read a real invoice, look something up in an ERP, call the right tool, and hand back something a person can act on.
-
-<br>
-
-**Selected work**
-
-| | |
-|:--|:--|
-| [ai-frappe-builder](https://github.com/mohammedmanalodi/ai-frappe-builder) | Multi-agent system that turns a plain-English spec into an installable Frappe app |
-| [Invoice-Data-Extractor](https://github.com/mohammedmanalodi/Invoice-Data-Extractor) | Invoice photo in, structured JSON out. PaddleOCR and Mistral-7B |
-| [LicensePlateAnalyzer](https://github.com/mohammedmanalodi/LicensePlateAnalyzer) | Indian number plates from traffic video. YOLOv8 and Tesseract |
-| [chatbot](https://github.com/mohammedmanalodi/chatbot) | Llama 2 fine-tuned with LoRA for a college help desk |
-| [desi-mom](https://github.com/mohammedmanalodi/desi-mom) | Your terminal errors, with a desi mom's opinion |
+I like the part of AI that happens after the demo. Teaching a model to read a crumpled invoice, find the right customer in an ERP and not hallucinate the GST is my idea of a good day.
 
 <br>
 
